@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: skfolio
-  version: "1.17.1"
+  version: "1.17.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 8727197bb4202d06b7ba04c8ec3ad411db714ead137db2d29d976151f98cfcbb
+  sha256: e16e898bb5432e6c52ba3a0f05aa4a1a9a9a3f53d04e26c4637211409958ed1e
 
 build:
   number: 0
@@ -27,7 +27,7 @@ requirements:
     - numpy >=1.24.0
     - scipy >=1.15.2
     - pandas >=2.1.0
-    - cvxpy-base >=1.5.0
+    - cvxpy-base >=1.6.0
     - clarabel >=0.10.0
     - scikit-learn >=1.6.0
     - plotly >=6.0.0
