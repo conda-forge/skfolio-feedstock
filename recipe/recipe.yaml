@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: skfolio
-  version: "1.18.3"
+  version: "1.18.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 1cd8f678ee7189e8df86e2a3fd742c051e9305d9ff47f933d8b6b023484b50b8
+  sha256: f670f319deafb90f932f0ae17dac62e900b0c57315ae8526979f8402b36db707
 
 build:
   number: 0
